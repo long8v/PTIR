@@ -1,6 +1,63 @@
 {
-  "count": 361,
+  "count": 365,
   "papers": [
+    {
+      "title": "RLPR: Extrapolating RLVR to General Domains without Verifiers",
+      "authors": "Yu, Ji, Wang et al.",
+      "date": "2025-06-23",
+      "type": "preprint",
+      "url": "http://arxiv.org/abs/2506.18254",
+      "tags": [
+        "Computer Science - Artificial Intelligence",
+        "Computer Science - Computation and Language",
+        "Computer Science - Machine Learning"
+      ]
+    },
+    {
+      "title": "Self-Improvement in Language Models: The Sharpening Mechanism",
+      "authors": "Huang, Block, Foster et al.",
+      "date": "2024-12-04",
+      "type": "preprint",
+      "url": "http://arxiv.org/abs/2412.01951",
+      "tags": [
+        "Computer Science - Artificial Intelligence",
+        "Computer Science - Computation and Language",
+        "Computer Science - Machine Learning",
+        "Statistics - Machine Learning"
+      ]
+    },
+    {
+      "title": "Likelihood-Based Reward Designs for General LLM Reasoning",
+      "authors": "Kwiatkowski, Butt, Labiad et al.",
+      "date": "2026-02-03",
+      "type": "preprint",
+      "url": "http://arxiv.org/abs/2602.03979",
+      "tags": [
+        "Computer Science - Computation and Language"
+      ]
+    },
+    {
+      "title": "Deep Think with Confidence",
+      "authors": "Fu, Wang, Tian et al.",
+      "date": "2025-08-21",
+      "type": "preprint",
+      "url": "http://arxiv.org/abs/2508.15260",
+      "tags": [
+        "Computer Science - Machine Learning"
+      ]
+    },
+    {
+      "title": "Beyond Binary Rewards: Training LMs to Reason About Their Uncertainty",
+      "authors": "Damani, Puri, Slocum et al.",
+      "date": "2026-05-15",
+      "type": "preprint",
+      "url": "http://arxiv.org/abs/2507.16806",
+      "tags": [
+        "Computer Science - Artificial Intelligence",
+        "Computer Science - Computation and Language",
+        "Computer Science - Machine Learning"
+      ]
+    },
     {
       "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
       "authors": "Frantar, Ashkboos, Hoefler et al.",
@@ -42,17 +99,6 @@
       "url": "http://arxiv.org/abs/2610.31779",
       "tags": [
         "Computer Science - Robotics"
-      ]
-    },
-    {
-      "title": "RLSR: Reinforcement Learning from Self Reward",
-      "authors": "Simonds, Lopez, Yoshiyama et al.",
-      "date": "2025-08-06",
-      "type": "preprint",
-      "url": "http://arxiv.org/abs/2505.08827",
-      "tags": [
-        "Computer Science - Artificial Intelligence",
-        "Computer Science - Machine Learning"
       ]
     },
     {
