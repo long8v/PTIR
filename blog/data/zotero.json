@@ -1,6 +1,24 @@
 {
-  "count": 365,
+  "count": 367,
   "papers": [
+    {
+      "title": "WHEN ATTENTION SINK EMERGES IN LANGUAGE MODELS: AN EMPIRICAL VIEW",
+      "authors": "Gu, Pang, Du et al.",
+      "date": "2025",
+      "type": "journalArticle",
+      "url": "",
+      "tags": []
+    },
+    {
+      "title": "The Intrusion Pathway: How Non-Evidential Context Degrades Language Model Performance",
+      "authors": "Kukreja, Gupta, Mittal et al.",
+      "date": "2026-11-05",
+      "type": "preprint",
+      "url": "http://arxiv.org/abs/2611.07778",
+      "tags": [
+        "Computer Science - Artificial Intelligence"
+      ]
+    },
     {
       "title": "RLPR: Extrapolating RLVR to General Domains without Verifiers",
       "authors": "Yu, Ji, Wang et al.",
