@@ -1,6 +1,48 @@
 {
-  "count": 367,
+  "count": 371,
   "papers": [
+    {
+      "title": "Differential Transformer",
+      "authors": "Ye, Dong, Xia et al.",
+      "date": "2025-04-07",
+      "type": "preprint",
+      "url": "http://arxiv.org/abs/2410.05258",
+      "tags": [
+        "Computer Science - Computation and Language",
+        "Computer Science - Machine Learning"
+      ]
+    },
+    {
+      "title": "Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs",
+      "authors": "Kim, Kim, Han",
+      "date": "2026-03-03",
+      "type": "preprint",
+      "url": "http://arxiv.org/abs/2510.13251",
+      "tags": [
+        "Computer Science - Computer Vision and Pattern Recognition"
+      ]
+    },
+    {
+      "title": "An Empirical Study on How Video-LLMs Answer Video Questions",
+      "authors": "Gou, Ma, Duan et al.",
+      "date": "2025-08-21",
+      "type": "preprint",
+      "url": "http://arxiv.org/abs/2508.15360",
+      "tags": [
+        "Computer Science - Computer Vision and Pattern Recognition"
+      ]
+    },
+    {
+      "title": "Efficient Streaming Language Models with Attention Sinks",
+      "authors": "Xiao, Tian, Chen et al.",
+      "date": "2024-04-07",
+      "type": "preprint",
+      "url": "http://arxiv.org/abs/2309.17453",
+      "tags": [
+        "Computer Science - Artificial Intelligence",
+        "Computer Science - Computation and Language"
+      ]
+    },
     {
       "title": "WHEN ATTENTION SINK EMERGES IN LANGUAGE MODELS: AN EMPIRICAL VIEW",
       "authors": "Gu, Pang, Du et al.",
